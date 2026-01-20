@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - SIT</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Tajawal:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <section class="about-slider">
+        <a href="index.html" class="back-arrow d-flex align-items-center mb-4">
+            <i class="fa-solid fa-arrow-left me-2"></i>
+        </a>
+
+        <div id="aboutCarousel" class="carousel slide h-100" data-bs-ride="carousel">
+            <div class="carousel-inner h-100">
+                <div class="carousel-item active h-100">
+                    <img src="./assets/about-us-3.webp" class="d-block w-100 h-100" alt="About Image 1">
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="./assets/about-us-image-1.webp" class="d-block w-100 h-100" alt="About Image 2">
+                </div>
+                <div class="carousel-item h-100">
+                    <img src="./assets/about-us-2.webp" class="d-block w-100 h-100" alt="About Image 3">
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#aboutCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#aboutCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+            <!-- Dark overlay -->
+            <div class="carousel-overlay"></div>
+
+            <!-- Centered text -->
+            <div class="carousel-text text-center text-white">
+                <h2 class="section-title line" data-aos="fade-right" data-i18n="about_title">About Smart Inbox
+                    Technology</h2>
+                <p class="about-desc line" data-aos="fade-left" data-aos-delay="200" data-i18n="about_desc">
+                    Delivering innovative IT solutions and empowering businesses globally.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-alternate py-5">
+        <div class="container">
+
+            <!-- INTRO -->
+            <div class="section-intro text-center mb-5" data-aos="fade-up">
+                <h2 data-i18n="about_services_title">Smart Inbox Technology I.T. Company Services (SIT)</h2>
+                <p data-i18n="about_services_desc">
+                    Based in Dammam and Riyadh, Kingdom of Saudi Arabia, Smart Inbox Technology I.T. Company Services
+                    (SIT)
+                    delivers smart, reliable, and future-ready technology solutions to help businesses operate
+                    efficiently
+                    and securely.
+                </p>
+            </div>
+
+            <!-- ROW 1 -->
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h3 data-i18n="our_story_title">Our Story</h3>
+                    <p data-i18n="our_story_desc">
+                        Established in 2024 (CR No. 2050191028), SIT has grown into a trusted technology partner for
+                        companies of all sizes, both locally and internationally. We focus on building secure,
+                        scalable, and efficient solutions tailored to modern business needs.
+                    </p>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <img src="./assets/about-us-1.jpg" class="img-fluid rounded shadow" alt="About SIT">
+                </div>
+            </div>
+
+            <!-- ROW 2 (REVERSED) -->
+            <div class="row align-items-center mb-5 flex-lg-row-reverse">
+                <div class="col-lg-6" data-aos="fade-left">
+                    <h3 data-i18n="web_erp_mobile_title">Web, ERP & Mobile Solutions</h3>
+                    <ul>
+                        <li><strong data-i18n="web_dev_title">Web Design & Development:</strong> <span
+                                data-i18n="web_dev_desc">Creative, responsive, and scalable websites.</span></li>
+                        <li><strong data-i18n="erp_sys_title">Company & ERP Systems:</strong> <span
+                                data-i18n="erp_sys_desc">Custom enterprise systems that streamline operations.</span>
+                        </li>
+                        <li><strong data-i18n="mobile_app_title">Mobile App Development:</strong> <span
+                                data-i18n="mobile_app_desc">iOS and Android apps to enhance engagement.</span></li>
+                    </ul>
+                </div>
+                <div class="col-lg-6" data-aos="fade-right">
+                    <img src="./assets/web_and_erp_img.jpg" class="img-fluid rounded shadow" alt="Web and ERP Services">
+                </div>
+            </div>
+
+            <!-- ROW 3 -->
+            <div class="row align-items-center mb-5">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h3 data-i18n="it_infra_title">IT Infrastructure & Support</h3>
+                    <ul>
+                        <li data-i18n="it_infra_li1">IT Infrastructure & Network Solutions</li>
+                        <li data-i18n="it_infra_li2">System Integration & Data Centers</li>
+                        <li data-i18n="it_infra_li3">Technical Support & IT Consultation</li>
+                    </ul>
+                    <p data-i18n="it_infra_desc">
+                        Our reliable support services reduce downtime and ensure your systems run smoothly at all times.
+                    </p>
+                </div>
+                <div class="col-lg-6" data-aos="fade-left">
+                    <img src="./assets/IT_infra_and_support.jpg" class="img-fluid rounded shadow"
+                        alt="IT Infrastructure">
+                </div>
+            </div>
+
+            <!-- ROW 4 (REVERSED) -->
+            <div class="row align-items-center mb-5 flex-lg-row-reverse">
+                <div class="col-lg-6" data-aos="fade-left">
+                    <h3 data-i18n="security_title">Security, Low Current & Smart Systems</h3>
+                    <ul>
+                        <li data-i18n="security_li1">CCTV & Security Systems</li>
+                        <li data-i18n="security_li2">Access Control & Structured Cabling</li>
+                        <li data-i18n="security_li3">Intercom & PA Systems</li>
+                        <li data-i18n="security_li4">BMS Software Development & Maintenance</li>
+                        <li data-i18n="security_li5">Fire Alarm & Electrical Installation</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6" data-aos="fade-right">
+                    <img src="./assets/security_systems.jpg" class="img-fluid rounded shadow" alt="Security Systems">
+                </div>
+            </div>
+
+            <!-- WHY CHOOSE SIT -->
+            <div class="why-choose text-center mt-5">
+                <h3 data-aos="fade-up" data-i18n="why_choose_title">Why Choose SIT?</h3>
+
+                <div class="row mt-4 g-4">
+                    <div class="col-md-4" data-aos="zoom-in" data-aos-delay="0">
+                        <div class="why-card h-100">
+                            <i class="fa-solid fa-layer-group"></i>
+                            <h5 data-i18n="why_1_title">One-Stop Technology Partner</h5>
+                            <p data-i18n="why_1_desc">All your IT, digital, and low-current solutions under one trusted
+                                provider.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="why-card h-100">
+                            <i class="fa-solid fa-hand-holding-dollar"></i>
+                            <h5 data-i18n="why_2_title">Cost-Effective & Scalable</h5>
+                            <p data-i18n="why_2_desc">Solutions designed to grow with your business while staying
+                                budget-friendly.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="why-card h-100">
+                            <i class="fa-solid fa-users-gear"></i>
+                            <h5 data-i18n="why_3_title">Experienced Technical Team</h5>
+                            <p data-i18n="why_3_desc">Skilled professionals delivering reliable and innovative
+                                solutions.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="why-card h-100">
+                            <i class="fa-solid fa-headset"></i>
+                            <h5 data-i18n="why_4_title">Reliable Long-Term Support</h5>
+                            <p data-i18n="why_4_desc">Continuous maintenance and support to ensure smooth operations.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="why-card h-100">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <h5 data-i18n="why_5_title">Safety & Innovation Focused</h5>
+                            <p data-i18n="why_5_desc">Security-driven solutions built with modern and safe technologies.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4" data-aos="zoom-in" data-aos-delay="500">
+                        <div class="why-card h-100">
+                            <i class="fa-solid fa-rocket"></i>
+                            <h5 data-i18n="why_6_title">Future-Ready Solutions</h5>
+                            <p data-i18n="why_6_desc">Technology designed to adapt to tomorrow’s business challenges.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CLOSING -->
+            <div class="closing-text text-center mt-5" data-aos="fade-up">
+                <p data-i18n="slogan_desc">
+                    At Smart Inbox Technology, we don’t just provide services—we build long-term partnerships.
+                    Our goal is to simplify technology, enhance security, and support sustainable business growth.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MISSION & VISION CARDS -->
+    <section class="about-mv py-5 bg-light">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Mission -->
+                <div class="col-12 col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 shadow-sm mv-card mission-card">
+                        <div class="card-body d-flex align-items-start gap-3">
+
+                            <!-- TEXT -->
+                            <div class="mv-content">
+                                <h5 class="card-title" data-i18n="mission_title">Our Mission</h5>
+
+                                <p class="card-text" data-i18n="mission_desc">
+                                    To provide your company with affordable, high-quality IT products and services with
+                                    efficient,
+                                    professional customer service and support that will help your business grow and
+                                    succeed.
+                                </p>
+                            </div>
+
+                            <!-- CIRCULAR IMAGE -->
+                            <div class="mv-image">
+                                <img src="./assets/mission-pic.jpg" alt="Mission">
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vision -->
+                <div class="col-12 col-lg-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card h-100 shadow-sm mv-card vision-card">
+                        <div class="card-body d-flex align-items-start gap-3">
+
+                            <!-- TEXT -->
+                            <div class="mv-content">
+                                <h5 class="card-title" data-i18n="vision_title">Our Vision</h5>
+
+                                <p class="card-text" data-i18n="vision_desc">
+                                    We strive to fill the need for efficient and innovative technologies with
+                                    cutting-edge solutions
+                                    that will make your life easier.
+                                </p>
+                            </div>
+
+                            <!-- CIRCULAR IMAGE -->
+                            <div class="mv-image">
+                                <img src="./assets/vision-pic.jpg" alt="Vision">
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CENTERED PARAGRAPH SECTION -->
+    <section class="about-paragraph py-5 text-center" data-aos="fade-up">
+        <div class="container">
+            <p class="lead" style="font-weight: 600;" data-i18n="about_lead">
+                Since 2024, we’ve been providing cutting-edge IT solutions to businesses across Saudi Arabia and beyond.
+                With our CR # 2050191028, we continue to grow and innovate in the fields of web development, network
+                support, and IT infrastructure.
+            </p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div class="footer-col" data-aos="fade-up">
+                    <a href="#" class="footer-logo">
+                        <img src="assets/logo.png" alt="SIT Logo"
+                            style="height: 40px; background:white; padding:5px; border-radius:4px;">
+                    </a>
+                    <p class="footer-desc" data-i18n="footer_desc" style="margin-top: 20px;">
+                        Since 2024, providing cutting-edge IT solutions across Saudi Arabia.
+                    </p>
+
+                    <ul class="contact-list">
+                        <li class="office-map">
+                            <div class="office-info">
+                                <div class="icon-box">
+                                    <i class="fa-solid fa-building"></i>
+                                </div>
+                                <span data-i18n="address_1">
+                                    <strong>Head Office:</strong><br>
+                                    5330 Najd Street Almazrouyiah<br>
+                                    Dammam, Saudi Arabia 32414
+                                </span>
+                            </div>
+
+                            <div class="office-map-embed">
+                                <iframe
+                                    src="https://www.google.com/maps?q=5330+Najd+Street+Almazrouyiah+Dammam+Saudi+Arabia&output=embed"
+                                    loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                                </iframe>
+                            </div>
+                        </li>
+
+                        <li>
+                            <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                            <span data-i18n="address_2"><strong>Branch:</strong> Building 7, Business Gate, Riyadh City,
+                                Saudi Arabia</span>
+                        </li>
+                        <li>
+                            <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                            <span>info@smartinboxtech.site</span>
+                        </li>
+                        <li>
+                            <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                            <span dir="ltr">+966 50 862 4264</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                    <h4 data-i18n="footer_links">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home" data-i18n="nav_home">Home</a></li>
+                        <li><a href="#services" data-i18n="nav_services">Services</a></li>
+                        <li><a href="#partners" data-i18n="partners_title">Partners</a></li>
+                        <li><a href="#team" data-i18n="nav_team">Team</a></li>
+                        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                    <h4 data-i18n="footer_msg">Send us a Message</h4>
+                    <form class="footer-form">
+                        <div class="input-group">
+                            <input type="text" id="name" required data-i18n-placeholder="name">
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" required data-i18n-placeholder="email">
+
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" rows="4" required placeholder=" "
+                                data-i18n-placeholder="message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-submit" data-i18n="btn_submit">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom" data-aos="fade-up">
+                <p>&copy; 2024 Smart Inbox Technology. <span data-i18n="rights">All Rights Reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            easing: 'ease-out-cubic',
+            once: false,
+            offset: 100
+        });
+
+        function isInViewport(el) {
+            const rect = el.getBoundingClientRect();
+            return (
+                rect.top < (window.innerHeight || document.documentElement.clientHeight) &&
+                rect.bottom > 0
+            );
+        }
+
+        const aosElements = document.querySelectorAll('[data-aos]');
+        window.addEventListener('scroll', () => {
+            aosElements.forEach(el => {
+                if (!isInViewport(el)) {
+                    el.classList.remove('aos-animate');
+                }
+            });
+        });
+    </script>
+
+</body>
+
+</html>

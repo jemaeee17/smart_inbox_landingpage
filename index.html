@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Inbox Technology (SIT) | IT Solutions KSA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Tajawal:wght@400;500;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container-fluid">
+            <nav>
+                <a href="#" class="logo">
+                    <img src="assets/logo.png" alt="Smart Inbox Technology Logo">
+                </a>
+
+                <div class="nav-wrapper">
+                    <ul class="nav-links">
+                        <li><a href="#home" data-i18n="nav_home">Home</a></li>
+                        <li><a href="#about" data-i18n="nav_about">About</a></li>
+                        <li><a href="/about-us.html" data-i18n="nav_our_story">Our Story</a></li>
+                        <li><a href="#services" data-i18n="nav_services">Services</a></li>
+                        <li><a href="#partners" data-i18n="nav_partners">Partners</a></li>
+                        <li><a href="#team" data-i18n="nav_team">Team</a></li>
+                        <li><a href="#legal" data-i18n="nav_legal">Legal</a></li>
+                        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+
+                    <button id="lang-toggle" class="lang-btn">
+                        <i class="fa-solid fa-globe"></i> <span>العربية</span>
+                    </button>
+
+                    <div class="mobile-toggle">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+
+        <div class="video-bg-wrapper">
+            <div class="video-foreground">
+                <video autoplay muted loop playsinline poster="assets/herobg.avif">
+                    <source src="assets/herovid.mp4#t=20" type="video/mp4">
+                </video>
+            </div>
+            <div class="video-overlay"></div>
+        </div>
+
+        <div class="container hero-content-layer">
+            <div class="hero-wrapper">
+                <div class="hero-content">
+
+                    <span class="section-subtitle hero-sub" data-i18n="hero_sub">
+                        Consulting and Technical Support
+                    </span>
+
+                    <h1 id="hero-title">
+                        <span class="hero-line line-1"><span class="type-text" data-i18n="hero_line1">Empowering
+                                Your</span></span>
+                        <span class="hero-line line-2"><span class="type-text" data-i18n="hero_line2">Business
+                                Through</span></span>
+                        <span class="hero-line text-gradient line-3">
+                            <span class="type-text" data-i18n="hero_line3">Technology Solutions</span>
+                        </span>
+                    </h1>
+
+                    <p id="hero-desc" class="hero-desc" data-i18n="hero_desc">
+                        Headquartered in Dammam with a branch in Riyadh, we deliver software development, outsourcing,
+                        and IT support to the Kingdom.
+                    </p>
+
+                    <div class="hero-actions hero-btn">
+                        <a href="#contact" class="btn-hero">
+                            <span data-i18n="btn_start">Get Started</span>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <section class="about py-5" id="about">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- LEFT: Image -->
+                <div class="col-lg-6 mb-4 mb-lg-0 about-content">
+                    <img src="./assets/who-we-are-img.jpg" alt="About Image" class="img-fluid rounded shadow">
+                </div>
+
+                <!-- RIGHT: Text Content -->
+                <div class="col-lg-6">
+                    <span class="about-subtitle line from-left d-block mb-2" data-i18n="who_we_are">Who We Are</span>
+
+                    <h2 class="section-title">
+                        <span class="line from-left" data-i18n="about_line1">Rooted in the Kingdom,</span>
+                        <span class="line from-right text-secondary" data-i18n="about_line2">Engineered for
+                            Excellence.</span>
+                    </h2>
+
+                    <p class="about-desc">
+                        <span class="line from-left" data-i18n="about_desc1"><strong>Smart Inbox Technology
+                                (SIT)</strong> – CR
+                            #2050191028.</span><br>
+                        <span class="line from-right" data-i18n="about_desc2">
+                            Established in 2024, SIT began as a premier IT solutions provider supporting recruitment
+                            agencies and has expanded globally to deliver innovative, scalable systems.
+                        </span>
+                    </p>
+
+                    <!-- Button -->
+                    <a href="/about-us.html" class="btn btn-primary mt-3" data-i18n="btn_discover">Discover More</a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+
+        <!-- Video Background -->
+        <div class="video-bg-wrapper">
+            <div class="video-foreground">
+                <video autoplay muted loop playsinline>
+                    <source src="https://videos.pexels.com/video-files/3129671/3129671-uhd_2560_1440_30fps.mp4"
+                        type="video/mp4">
+                </video>
+            </div>
+            <div class="video-overlay"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="container content-layer">
+
+            <!-- Header -->
+            <div class="services-header">
+                <span class="section-subtitle" data-i18n="services_sub">
+                    What We Offer
+                </span>
+
+                <h2 class="section-title" data-i18n="services_head">
+                    Comprehensive IT <br>
+                    <span class="text-gradient">Solutions</span>
+                </h2>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="services-grid">
+
+                <!-- CARD 1 -->
+                <article class="service-card">
+                    <div class="service-img-header">
+                        <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?q=80&w=600&auto=format&fit=crop"
+                            alt="Web Design & Software Development">
+                    </div>
+
+                    <div class="service-body">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+
+                        <h3 data-i18n="serv_1_title">
+                            Web Design & Software Development
+                        </h3>
+
+                        <p data-i18n="serv_1_desc">
+                            Responsive web design and custom software solutions tailored for companies.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- CARD 2 -->
+                <article class="service-card">
+                    <div class="service-img-header">
+                        <img src="https://smartinboxtech.site/wp-content/uploads/2025/02/pexels-luis-gomes-166706-546819-1-1536x1020.jpg"
+                            alt="Outsource Support">
+                    </div>
+
+                    <div class="service-body">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-users-gear"></i>
+                        </div>
+
+                        <h3 data-i18n="serv_6_title">
+                            Outsource Support & 3rd Party
+                        </h3>
+
+                        <p data-i18n="serv_6_desc">
+                            We provide skilled manpower and technical outsourcing to reduce operational costs.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- CARD 3 -->
+                <article class="service-card">
+                    <div class="service-img-header">
+                        <img src="https://smartinboxtech.site/wp-content/uploads/2025/02/pexels-divinetechygirl-1181244-1536x1025.jpg"
+                            alt="Mobile App Development">
+                    </div>
+
+                    <div class="service-body">
+                        <div class="service-icon">
+                            <i class="fa-brands fa-android"></i>
+                        </div>
+
+                        <h3 data-i18n="serv_5_title">
+                            Mobile App Development
+                        </h3>
+
+                        <p data-i18n="serv_5_desc">
+                            Native and hybrid mobile applications for iOS and Android.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- CARD 4 -->
+                <article class="service-card">
+                    <div class="service-img-header">
+                        <img src="https://smartinboxtech.site/wp-content/uploads/2024/09/services-2.jpg"
+                            alt="Network Infrastructure">
+                    </div>
+
+                    <div class="service-body">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-server"></i>
+                        </div>
+
+                        <h3 data-i18n="serv_2_title">
+                            Network Infrastructure
+                        </h3>
+
+                        <p data-i18n="serv_2_desc">
+                            Secure network setup, maintenance, and IT infrastructure implementation.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- CARD 5 -->
+                <article class="service-card">
+                    <div class="service-img-header">
+                        <img src="https://smartinboxtech.site/wp-content/uploads/2024/09/services-3.jpg"
+                            alt="IT Technical Support">
+                    </div>
+
+                    <div class="service-body">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-headset"></i>
+                        </div>
+
+                        <h3 data-i18n="serv_3_title">
+                            IT Technical Support
+                        </h3>
+
+                        <p data-i18n="serv_3_desc">
+                            24/7 professional support for hardware, software, and connectivity issues.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- CARD 6 -->
+                <article class="service-card">
+                    <div class="service-img-header">
+                        <img src="https://smartinboxtech.site/wp-content/uploads/2024/09/services-4.jpg"
+                            alt="CCTV Maintenance">
+                    </div>
+
+                    <div class="service-body">
+                        <div class="service-icon">
+                            <i class="fa-solid fa-video"></i>
+                        </div>
+
+                        <h3 data-i18n="serv_4_title">
+                            CCTV Maintenance
+                        </h3>
+
+                        <p data-i18n="serv_4_desc">
+                            Security camera installation and maintenance services.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="partners" id="partners">
+        <div class="container">
+            <div class="section-center">
+                <span class="section-subtitle" data-i18n="our_ecosystem">Our Ecosystem</span>
+                <h2 class="section-title" data-i18n="partners_title">Our <span class="text-secondary">Partners</span>
+                </h2>
+            </div>
+
+            <div class="partners-wrapper">
+                <div class="partners-track" id="partnersTrack">
+                    <div class="partner-logo"><img src="assets/horse.png" alt="Sim-Soh"
+                            onerror="this.src='https://placehold.co/150x80?text=SIM-SOH'"></div>
+                    <div class="partner-logo"><img src="assets/amdc.png" alt="AMDC"
+                            onerror="this.src='https://placehold.co/150x80?text=AMDC'"></div>
+                    <div class="partner-logo"><img src="assets/design.png" alt="Design Dimensions"
+                            onerror="this.src='https://placehold.co/150x80?text=Design+Dimensions'"></div>
+                    <div class="partner-logo"><img src="assets/inma.png" alt="Inma AlSharq"
+                            onerror="this.src='https://placehold.co/150x80?text=Inma+AlSharq'"></div>
+                    <div class="partner-logo"><img src="assets/migrantlogo.png" alt="DMW"
+                            onerror="this.src='https://placehold.co/150x80?text=DMW'"></div>
+
+                    <div class="partner-logo"><img src="assets/boylogo.png" alt="boy"
+                            onerror="this.src='https://placehold.co/150x80?text=boy'"></div>
+                    <div class="partner-logo"><img src="assets/mappia.png" alt="Mappia"
+                            onerror="this.src='https://placehold.co/150x80?text=Mappia'"></div>
+                    <div class="partner-logo"><img src="assets/techtwist.png" alt="TechTwist"
+                            onerror="this.src='https://placehold.co/150x80?text=Tech+Twist'"></div>
+
+
+                    <div class="partner-logo"><img src="assets/horse.png" alt="Sim-Soh"
+                            onerror="this.src='https://placehold.co/150x80?text=SIM-SOH'"></div>
+                    <div class="partner-logo"><img src="assets/amdc.png" alt="AMDC"
+                            onerror="this.src='https://placehold.co/150x80?text=AMDC'"></div>
+                    <div class="partner-logo"><img src="assets/design.png" alt="Design Dimensions"
+                            onerror="this.src='https://placehold.co/150x80?text=Design+Dimensions'"></div>
+                    <div class="partner-logo"><img src="assets/inma.png" alt="Inma AlSharq"
+                            onerror="this.src='https://placehold.co/150x80?text=Inma+AlSharq'"></div>
+                    <div class="partner-logo"><img src="assets/migrantlogo.png" alt="DMW"
+                            onerror="this.src='https://placehold.co/150x80?text=DMW'"></div>
+
+                    <div class="partner-logo"><img src="assets/boylogo.png" alt="boy"
+                            onerror="this.src='https://placehold.co/150x80?text=boy'"></div>
+                    <div class="partner-logo"><img src="assets/mappia.png" alt="Mappia"
+                            onerror="this.src='https://placehold.co/150x80?text=Mappia'"></div>
+                    <div class="partner-logo"><img src="assets/techtwist.png" alt="TechTwist"
+                            onerror="this.src='https://placehold.co/150x80?text=Tech+Twist'"></div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="team" id="team">
+        <div class="section-center" data-aos="fade-up">
+            <span class="section-subtitle" data-i18n="team_sub">Our Team</span>
+            <h2 class="section-title" data-i18n="team_head">Meet Our <span class="text-secondary">Experts</span>
+            </h2>
+
+            <p class="section-description" data-i18n="team_desc">
+                Based in Riyadh and Dammam, Kingdom of Saudi Arabia, our team of professionals brings together years
+                of experience in IT solutions, web development, and technical support to deliver excellence in every
+                project.
+            </p>
+        </div>
+
+        <div class="team-slider">
+            <div class="team-track" id="teamTrack">
+
+                <div class="team-card">
+                    <div class="team-img"><img src="assets/ceo.png" alt="Nawaf Al Anazi"></div>
+                    <h3>Nawaf Al Anazi</h3>
+                    <p class="role" data-i18n="role_ceo">CEO / Founder</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-img"><img src="assets/engr_sab.png" alt="Engr. Ferdenand Sabado"></div>
+                    <h3>Engr. Ferdenand Ibraheem Sabado</h3>
+                    <p class="role" data-i18n="role_pm">Project Manager</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-img"><img src="assets/chavez.png" alt="Dexter John Chavez"></div>
+                    <h3>Dexter John Chavez</h3>
+                    <p class="role" data-i18n="role_fe">Frontend / WordPress</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-img"><img src="assets/hanin.png" alt="Hanan A.Naim"></div>
+                    <h3>Hanan A.Naim</h3>
+                    <p class="role" data-i18n="role_trans">Translator</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-img"><img src="assets/renier.png" alt="Renier Trenuela"></div>
+                    <h3>Renier Trenuela</h3>
+                    <p class="role" data-i18n="role_be">Backend / Laravel</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-img"><img src="assets/almar.png" alt="Almar Medina"></div>
+                    <h3>Almar Medina</h3>
+                    <p class="role" data-i18n="role_sup">Technical Support</p>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-img"><img src="assets/ceo.png" alt="Nawaf Al Anazi"></div>
+                    <h3>Nawaf Al Anazi</h3>
+                    <p class="role" data-i18n="role_ceo">CEO / Founder</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-img"><img src="assets/engr_sab.png" alt="Engr. Ferdenand Sabado"></div>
+                    <h3>Engr. Ferdenand Ibraheem Sabado</h3>
+                    <p class="role" data-i18n="role_pm">Project Manager</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-img"><img src="assets/chavez.png" alt="Dexter John Chavez"></div>
+                    <h3>Dexter John Chavez</h3>
+                    <p class="role" data-i18n="role_fe">Frontend / WordPress</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-img"><img src="assets/hanin.png" alt="Hanan A.Naim"></div>
+                    <h3>Hanan A.Naim</h3>
+                    <p class="role" data-i18n="role_trans">Translator</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-img"><img src="assets/renier.png" alt="Renier Trenuela"></div>
+                    <h3>Renier Trenuela</h3>
+                    <p class="role" data-i18n="role_be">Backend / Laravel</p>
+                </div>
+                <div class="team-card">
+                    <div class="team-img"><img src="assets/almar.png" alt="Almar Medina"></div>
+                    <h3>Almar Medina</h3>
+                    <p class="role" data-i18n="role_sup">Technical Support</p>
+                </div>
+
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section class="legal" id="legal">
+        <div class="container">
+
+            <!-- Bootstrap ROW -->
+            <div class="legal-row row g-3 align-items-stretch justify-content-center" data-aos="zoom-in"
+                data-aos-duration="1000">
+
+                <!-- LEFT: IMAGE -->
+                <div class="legal-middle col-lg-6 d-flex">
+                    <img src="./assets/vat_cert.jpg" alt="Vat Certificate Image" class="img-fluid legal-image">
+                </div>
+
+                <!-- RIGHT: CARD -->
+                <div class="legal-right col-lg-6 d-flex">
+                    <div class="legal-box w-100">
+                        <div class="legal-info">
+                            <h3 data-i18n="legal_title">Individual Establishment Registration</h3>
+                            <p><strong>Smart Inbox Technology (SIT)</strong></p>
+                            <p>
+                                <span data-i18n="reg_no">Registration No.</span>
+                                <strong class="text-secondary">2050191028</strong>
+                            </p>
+                            <p>
+                                <span data-i18n="issue_date">Issue Date:</span> 29/12/1445
+                            </p>
+                        </div>
+
+                        <div class="legal-verify">
+                            <i class="fa-solid fa-qrcode" style="font-size: 80px; color: var(--primary);"></i>
+                            <p>
+                                <small data-i18n="verify_text">
+                                    Verify authenticity via Ministry of Commerce portal
+                                </small>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div class="footer-col" data-aos="fade-up">
+                    <a href="#" class="footer-logo">
+                        <img src="assets/logo.png" alt="SIT Logo"
+                            style="height: 40px; background:white; padding:5px; border-radius:4px;">
+                    </a>
+                    <p class="footer-desc" data-i18n="footer_desc" style="margin-top: 20px;">
+                        Since 2024, providing cutting-edge IT solutions across Saudi Arabia.
+                    </p>
+
+                    <ul class="contact-list">
+                        <li class="office-map">
+                            <div class="office-info">
+                                <div class="icon-box">
+                                    <i class="fa-solid fa-building"></i>
+                                </div>
+                                <span data-i18n="address_1">
+                                    <strong>Head Office:</strong><br>
+                                    5330 Najd Street Almazrouyiah<br>
+                                    Dammam, Saudi Arabia 32414
+                                </span>
+                            </div>
+
+                            <div class="office-map-embed">
+                                <iframe
+                                    src="https://www.google.com/maps?q=5330+Najd+Street+Almazrouyiah+Dammam+Saudi+Arabia&output=embed"
+                                    loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                                </iframe>
+                            </div>
+                        </li>
+
+                        <li>
+                            <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                            <span data-i18n="address_2"><strong>Branch:</strong> Building 7, Business Gate, Riyadh
+                                City, Saudi Arabia</span>
+                        </li>
+                        <li>
+                            <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                            <span>info@smartinboxtech.site</span>
+                        </li>
+                        <li>
+                            <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                            <span dir="ltr">+966 50 862 4264</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="100">
+                    <h4 data-i18n="footer_links">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home" data-i18n="nav_home">Home</a></li>
+                        <li><a href="#services" data-i18n="nav_services">Services</a></li>
+                        <li><a href="#partners" data-i18n="partners_title">Partners</a></li>
+                        <li><a href="#team" data-i18n="nav_team">Team</a></li>
+                        <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col" data-aos="fade-up" data-aos-delay="200">
+                    <h4 data-i18n="footer_msg">Send us a Message</h4>
+                    <form class="footer-form">
+                        <div class="input-group">
+                            <input type="text" id="name" required data-i18n-placeholder="name">
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" required data-i18n-placeholder="email">
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" rows="4" required data-i18n-placeholder="message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-submit" data-i18n="btn_submit">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Smart Inbox Technology. <span data-i18n="rights">All Rights Reserved.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/gsap@3/dist/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/gsap@3/dist/TextPlugin.min.js"></script>
+    <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
