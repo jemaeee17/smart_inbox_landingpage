@@ -689,6 +689,22 @@ document.addEventListener("DOMContentLoaded", () => {
 const languageChangeEvent = new Event("languageChange");
 document.dispatchEvent(languageChangeEvent);
 
+function sendEmail(event) {
+    event.preventDefault(); // stop normal form submit
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const message = document.getElementById("message").value;
+
+    const recipient = "ferdenandibraheemsabado@smartinboxtech.site"; 
+    const subject = encodeURIComponent("New Contact Form Message");
+    const body = encodeURIComponent(
+        `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`
+    );
+
+    window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+}
+
 
 
 
